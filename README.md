@@ -25,3 +25,49 @@ Spring Boot backend + React (Vite) frontend + SQL Server.
 
 Admin login gives a token kept in server memory (8 hours, cleared when the backend restarts).
 Everything under /api/admin needs it.
+
+## Key Project Highlights
+
+- **Full-Stack Architecture:** Separate React frontend and Spring Boot backend for better organization and maintainability.
+- **Centralized Management:** A dedicated admin dashboard for managing products, customers, orders, inventory, and delivery settings.
+- **Inventory Management:** Automatic stock restoration when an order is cancelled.
+- **Order Lifecycle Management:** Structured order processing from placement to delivery.
+- **Business Reporting:** Daily sales reports with PDF and CSV export capabilities.
+- **Secure Admin Access:** Token-based authentication for administrative API operations.
+
+## System Architecture
+
+The application follows a client-server architecture:
+
+- **Frontend:** React with Vite provides the user interface.
+- **Backend:** Spring Boot handles business logic and REST API operations.
+- **Database:** Microsoft SQL Server stores application data.
+- **Communication:** The frontend communicates with the backend through REST APIs.
+
+## Future Enhancements
+
+Potential improvements for future development:
+
+- Online payment gateway integration.
+- Email notifications for order updates.
+- Advanced sales analytics and visual dashboards.
+- Customer order tracking.
+- Enhanced authentication and authorization.
+
+## Learning Outcomes
+
+This project provides practical experience in:
+
+- Full-stack web application development.
+- REST API design and integration.
+- Relational database design and management.
+- Frontend and backend integration.
+- Git and GitHub version control.
+- E-commerce business workflow management.
+
+---
+
+Project: AquaWorld  
+Category: Full-Stack E-Commerce Web Application  
+Status: Under Development
+
