@@ -71,3 +71,11 @@ Project: AquaWorld
 Category: Full-Stack E-Commerce Web Application  
 Status: Under Development
 
+
+## Customer Shopping Features
+
+- **Product Browsing:** Explore ornamental fish with product images, descriptions, and prices.
+- **Shopping Cart:** Add fish to the cart and manage selected items before checkout.
+- **Order Placement:** Submit orders through the website.
+- **Customer Accounts:** Register and log in to access customer features.
+- **Order Management:** View and manage placed orders through the customer account.
